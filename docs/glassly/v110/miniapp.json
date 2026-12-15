@@ -1,0 +1,69 @@
+{
+  "$schema": "./node_modules/@glassly/miniapp-cli/schema/miniapp.schema.json",
+  "packageName": "com.hipstereclipse.pipboy",
+  "version": "1.1.0",
+  "name": "Pip-Boy",
+  "description": "A personal field terminal for your lenses with tasks, gear, notes, timers, speech, weather, navigation, radio and a body-status display.",
+  "icon": "icon.png",
+  "type": "standard",
+  "sdkVersion": "0.4.8",
+  "minHostVersion": "0.4.8",
+  "entry": {
+    "background": "background/index.js",
+    "ui": "ui/index.html"
+  },
+  "permissions": [
+    {
+      "type": "MICROPHONE",
+      "description": "Caption, translate, record, follow scripts or listen for voice requests when enabled.",
+      "required": false
+    },
+    {
+      "type": "AI",
+      "description": "Answer questions, suggest tips, summarize your chosen text and draw diagrams upon request.",
+      "required": false
+    },
+    {
+      "type": "CALENDAR",
+      "description": "Show your next appointments and in-app reminders when enabled.",
+      "required": false
+    },
+    {
+      "type": "READ_NOTIFICATIONS",
+      "description": "Show selected phone notifications on your lenses when enabled.",
+      "required": false
+    },
+    {
+      "type": "LOCATION",
+      "description": "Get directions or send rounded coordinates to Open-Meteo when requesting local weather.",
+      "required": false
+    }
+  ],
+  "hardwareRequirements": [
+    {
+      "type": "MICROPHONE",
+      "level": "OPTIONAL",
+      "description": "Use speech for captions or questions when available."
+    },
+    {
+      "type": "DISPLAY",
+      "level": "REQUIRED",
+      "description": "Render the HUD on the lenses."
+    },
+    {
+      "type": "SPEAKER",
+      "level": "OPTIONAL",
+      "description": "Optional spoken answers using the selected Glassly voice."
+    },
+    {
+      "type": "BUTTON",
+      "level": "OPTIONAL",
+      "description": "Move, confirm or go back with the glasses button."
+    },
+    {
+      "type": "IMU",
+      "level": "OPTIONAL",
+      "description": "Raise your head to see Day or advance one menu item when enabled."
+    }
+  ]
+}
